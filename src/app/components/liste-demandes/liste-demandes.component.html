@@ -1,0 +1,65 @@
+<div class="container mt-4">
+  <div class="row justify-content-center">
+    <div class="col-md-10">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2> Mes Tickets ({{tickets.length}})</h2>
+        <a routerLink="/formulaire" class="btn btn-primary">
+          Nouveau Ticket
+        </a>
+      </div>
+
+      @if (tickets.length === 0) {
+        <div class="card border-0 shadow-sm text-center py-5">
+          
+          <h4 class="text-muted mb-3">Aucun ticket enregistré</h4>
+          <p class="text-muted mb-4">Crée ton premier ticket pour commencer.</p>
+          <a routerLink="/formulaire" class="btn btn-primary btn-lg">
+            Créer le premier ticket
+          </a>
+        </div>
+      } @else {
+        <div class="card shadow">
+          <div class="table-responsive">
+            <table class="table table-hover mb-0">
+              <thead class="table-dark">
+                <tr>
+                  <th>Date</th>
+                  <th>Client</th>
+                  <th>Localisation</th>
+                  <th>Sujet</th>
+                  <th width="120">Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                @for (ticket of tickets; track ticket.date) {
+                  <tr>
+                    <td>
+                      <strong>{{ticket.date | date:'dd/MM HH:mm'}}</strong>
+                    </td>
+                    <td>
+                      <div>{{ticket.prenom}} {{ticket.nom}}</div>
+                      <small class="text-muted">{{ticket.email}}</small>
+                      @if (ticket.telephone) {
+                        <div> {{ticket.telephone}}</div>
+                      }
+                    </td>
+                    <td>
+                      <strong>{{ticket.commune}}</strong><br>
+                      <small class="text-muted">{{ticket.departement}}</small>
+                    </td>
+                    <td>{{ticket.sujet}}</td>
+                    <td>
+                      <button class="btn btn-sm btn-outline-danger">
+                        
+                      </button>
+                    </td>
+                  </tr>
+                }
+              </tbody>
+            </table>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</div>

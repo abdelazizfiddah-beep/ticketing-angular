@@ -1,0 +1,91 @@
+:host {
+  padding: 2rem 0;
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  min-height: 100vh;
+}
+
+.card {
+  border-radius: 24px;
+  border: none;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+
+.table {
+  margin-bottom: 0;
+}
+
+.table thead th {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  font-weight: 600;
+  border: none;
+  padding: 1.5rem 1.25rem;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.table tbody td {
+  padding: 1.5rem 1.25rem;
+  vertical-align: middle;
+  border-color: rgba(0,0,0,0.05);
+}
+
+.ticket-date {
+  font-weight: 700;
+  color: #2d3748;
+  font-size: 0.95rem;
+}
+
+.ticket-client {
+  .name { 
+    font-weight: 700; 
+    color: #2d3748; 
+    font-size: 1.1rem;
+  }
+  .email { 
+    color: #718096; 
+    font-size: 0.9rem;
+  }
+  .phone { 
+    color: #4a5568; 
+    font-size: 0.9rem;
+  }
+}
+
+.ticket-location {
+  .commune { 
+    font-weight: 700; 
+    color: #2d3748; 
+    font-size: 1rem;
+  }
+  .dept { 
+    color: #718096; 
+    font-size: 0.9rem;
+  }
+}
+
+.ticket-subject {
+  color: #4a5568;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.btn-sm {
+  padding: 0.5rem 1rem;
+  border-radius: 12px;
+  font-size: 0.875rem;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: #718096;
+}
+
+.empty-state i {
+  font-size: 5rem;
+  opacity: 0.5;
+  margin-bottom: 1.5rem;
+}

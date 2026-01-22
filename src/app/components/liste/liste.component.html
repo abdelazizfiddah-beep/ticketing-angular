@@ -1,0 +1,17 @@
+<div class="container">
+  <h2>Liste Demandes ({{tickets().length}})</h2>
+  
+  @if (tickets().length === 0) {
+    <div>Aucun ticket pour le moment</div>
+  } @else {
+    @for (ticket of tickets(); track ticket.id) {
+      <div class="ticket-item">
+        <div>{{ticket.date}}</div>
+        <div>{{ticket.nom}} {{ticket.prenom}}</div>
+        <div>{{ticket.commune}} ({{ticket.departement}})</div>
+        <div>{{ticket.sujet}}</div>
+        <div>{{ticket.statut}}</div>
+      </div>
+    }
+  }
+</div>
